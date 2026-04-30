@@ -23,3 +23,4 @@ Run node server.js and open http://localhost:3000.
 - public folder contains frontend files
 
 ## Notes
+- node_modules is ignored using .gitignore
