@@ -14,3 +14,4 @@ Run node server.js and open http://localhost:3000.
 - Static frontend files in public folder
 
 ## Tech Stack
+- Node.js
