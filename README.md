@@ -19,3 +19,4 @@ Run node server.js and open http://localhost:3000.
 - HTML, CSS, and JavaScript
 
 ## Project Structure
+- server.js handles the backend server
