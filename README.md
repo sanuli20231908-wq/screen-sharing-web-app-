@@ -31,3 +31,4 @@ Run node server.js and open http://localhost:3000.
 - Main server file: server.js
 - Main frontend file: public/index.html
 - Styling file: public/style.css
+- Browser logic file: public/app.js
