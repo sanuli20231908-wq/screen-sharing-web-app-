@@ -9,3 +9,4 @@ Run npm install to install dependencies.
 Run node server.js and open http://localhost:3000.
 
 ## Features
+- Start screen sharing from the browser
