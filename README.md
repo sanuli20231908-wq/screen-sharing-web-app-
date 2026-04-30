@@ -7,3 +7,5 @@ Run npm install to install dependencies.
 
 ## Usage
 Run node server.js and open http://localhost:3000.
+
+## Features
