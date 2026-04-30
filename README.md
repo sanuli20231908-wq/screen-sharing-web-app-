@@ -16,3 +16,4 @@ Run node server.js and open http://localhost:3000.
 ## Tech Stack
 - Node.js
 - Express.js
+- HTML, CSS, and JavaScript
