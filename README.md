@@ -28,3 +28,4 @@ Run node server.js and open http://localhost:3000.
 - Make sure the server is running before opening the app
 
 ## Development
+- Main server file: server.js
