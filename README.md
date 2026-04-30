@@ -10,3 +10,4 @@ Run node server.js and open http://localhost:3000.
 
 ## Features
 - Start screen sharing from the browser
+- Simple Node.js server setup
