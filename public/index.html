@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShareFlow</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>ShareFlow</h1>
+    <p class="subtitle">Real time screen sharing web app</p>
+
+    <div class="top-box">
+      <input type="text" id="userName" placeholder="Enter your name" />
+      <input type="text" id="roomId" placeholder="Enter room ID" />
+      <button id="createRoomBtn">Create Room</button>
+      <button id="joinRoomBtn">Join Room</button>
+      <button id="copyLinkBtn">Copy Link</button>
+    </div>
+
+    <div class="controls">
+      <button id="startCameraBtn">Start Camera</button>
+      <button id="shareBtn">Start Screen Share</button>
+      <button id="toggleMicBtn">Mute Mic</button>
+      <button id="toggleCamBtn">Stop Camera</button>
+      <button id="leaveBtn" class="leave">Leave</button>
+    </div>
+
+    <div class="main-grid">
+      <div class="video-section">
+        <div class="video-card">
+          <h3>You</h3>
+          <video id="localVideo" autoplay playsinline muted></video>
+        </div>
+
+        <div class="video-card">
+          <h3>Other User</h3>
+          <video id="remoteVideo" autoplay playsinline controls></video>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <div class="panel-card">
+          <h3>Participants</h3>
+          <ul id="participantsList"></ul>
+        </div>
+
+        <div class="panel-card">
+          <h3>Chat</h3>
+          <div id="chatMessages" class="chat-messages"></div>
+          <div class="chat-row">
+            <input type="text" id="chatInput" placeholder="Type message" />
+            <button id="sendChatBtn">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
