@@ -21,3 +21,5 @@ Run node server.js and open http://localhost:3000.
 ## Project Structure
 - server.js handles the backend server
 - public folder contains frontend files
+
+## Notes
