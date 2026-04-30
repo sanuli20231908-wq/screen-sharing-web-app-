@@ -35,3 +35,4 @@ Run node server.js and open http://localhost:3000.
 
 ## Local Testing
 - Start the server before testing the app
+- Use localhost:3000 to open the project locally
