@@ -34,3 +34,4 @@ Run node server.js and open http://localhost:3000.
 - Browser logic file: public/app.js
 
 ## Local Testing
+- Start the server before testing the app
