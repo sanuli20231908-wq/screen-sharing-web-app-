@@ -25,3 +25,4 @@ Run node server.js and open http://localhost:3000.
 ## Notes
 - node_modules is ignored using .gitignore
 - Run npm install after cloning the project
+- Make sure the server is running before opening the app
